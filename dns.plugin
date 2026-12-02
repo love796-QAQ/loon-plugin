@@ -5,7 +5,7 @@
 #!icon = https://github.com/BiliUniverse/Enhanced/raw/main/src/assets/icon_rounded.png
 #!tag = 自用
 #!system = iOS,iPadOS,macOS,tvOS
-#!date = 2026-12-01 18:17:41
+#!date = 2026-12-02 23:32:49
 #!system_version = 15
 
 [Host]
@@ -89,8 +89,6 @@
 *.123912.com = server:https://223.5.5.5/dns-query
 *.123952.com = server:https://223.5.5.5/dns-query
 *.123957.com = server:https://223.5.5.5/dns-query
-*.123juzi.com = server:https://223.5.5.5/dns-query
-*.123juzi.net = server:https://223.5.5.5/dns-query
 *.123pan.cn = server:https://223.5.5.5/dns-query
 *.123pan.com = server:https://223.5.5.5/dns-query
 *.123panpay.com = server:https://223.5.5.5/dns-query
@@ -191,6 +189,7 @@
 *.310win.com = server:https://223.5.5.5/dns-query
 *.315che.com = server:https://223.5.5.5/dns-query
 *.315dian.com = server:https://223.5.5.5/dns-query
+*.315jiage.cn = server:https://223.5.5.5/dns-query
 *.321fenx.com = server:https://223.5.5.5/dns-query
 *.3234.com = server:https://223.5.5.5/dns-query
 *.32r.com = server:https://223.5.5.5/dns-query
@@ -219,6 +218,7 @@
 *.360buyinternational.com = server:https://223.5.5.5/dns-query
 *.360chou.com = server:https://223.5.5.5/dns-query
 *.360daikuan.com = server:https://223.5.5.5/dns-query
+*.360dlcdn.com = server:https://223.5.5.5/dns-query
 *.360doc.com = server:https://223.5.5.5/dns-query
 *.360huzhubao.com = server:https://223.5.5.5/dns-query
 *.360jie.com = server:https://223.5.5.5/dns-query
@@ -233,6 +233,7 @@
 *.360safe.com = server:https://223.5.5.5/dns-query
 *.360scdn.com = server:https://223.5.5.5/dns-query
 *.360shouji.com = server:https://223.5.5.5/dns-query
+*.360shuke.com = server:https://223.5.5.5/dns-query
 *.360sjyh.cn = server:https://223.5.5.5/dns-query
 *.360so.com = server:https://223.5.5.5/dns-query
 *.360sou.cn = server:https://223.5.5.5/dns-query
@@ -361,7 +362,9 @@
 *.52ppt.com = server:https://223.5.5.5/dns-query
 *.52youzai.com = server:https://223.5.5.5/dns-query
 *.52z.com = server:https://223.5.5.5/dns-query
+*.53inside.com = server:https://223.5.5.5/dns-query
 *.53kf.com = server:https://223.5.5.5/dns-query
+*.53zaixian.com = server:https://223.5.5.5/dns-query
 *.55.com = server:https://223.5.5.5/dns-query
 *.55555.ink = server:https://223.5.5.5/dns-query
 *.5566ua.com = server:https://223.5.5.5/dns-query
@@ -432,6 +435,7 @@
 *.7moor-fs1.com = server:https://223.5.5.5/dns-query
 *.7moor.com = server:https://223.5.5.5/dns-query
 *.7po.com = server:https://223.5.5.5/dns-query
+*.7road.com = server:https://223.5.5.5/dns-query
 *.7sef.com = server:https://223.5.5.5/dns-query
 *.7x24cc.com = server:https://223.5.5.5/dns-query
 *.7xdown.com = server:https://223.5.5.5/dns-query
@@ -484,6 +488,7 @@
 *.95588.com.cn = server:https://223.5.5.5/dns-query
 *.95598.cn = server:https://223.5.5.5/dns-query
 *.95598pay.com = server:https://223.5.5.5/dns-query
+*.95ykf.com = server:https://223.5.5.5/dns-query
 *.962.net = server:https://223.5.5.5/dns-query
 *.9718.com = server:https://223.5.5.5/dns-query
 *.97973.com = server:https://223.5.5.5/dns-query
@@ -1185,6 +1190,8 @@
 *.baofeng.net = server:https://223.5.5.5/dns-query
 *.baomitu.com = server:https://223.5.5.5/dns-query
 *.baoxianshichang.com = server:https://223.5.5.5/dns-query
+*.baoxuexi.cn = server:https://223.5.5.5/dns-query
+*.baoxuexiedu.com = server:https://223.5.5.5/dns-query
 *.baozou.com = server:https://223.5.5.5/dns-query
 *.baozoumanhua.com = server:https://223.5.5.5/dns-query
 *.base.api.my7v.com = server:https://223.5.5.5/dns-query
@@ -1648,6 +1655,7 @@
 *.cardbaobao.com = server:https://223.5.5.5/dns-query
 *.carnoc.com = server:https://223.5.5.5/dns-query
 *.cas.cn = server:https://223.5.5.5/dns-query
+*.casarte.com = server:https://223.5.5.5/dns-query
 *.cb.baidu.com = server:https://223.5.5.5/dns-query
 *.cbern.com.cn = server:https://223.5.5.5/dns-query
 *.cbinews.com = server:https://223.5.5.5/dns-query
@@ -1682,6 +1690,7 @@
 *.cctime.com = server:https://223.5.5.5/dns-query
 *.cctv.cn = server:https://223.5.5.5/dns-query
 *.cctv.com = server:https://223.5.5.5/dns-query
+*.cctv.com.cn = server:https://223.5.5.5/dns-query
 *.cctv4g.com = server:https://223.5.5.5/dns-query
 *.cctvlib.cn = server:https://223.5.5.5/dns-query
 *.cctvlib.com.cn = server:https://223.5.5.5/dns-query
@@ -1889,6 +1898,7 @@
 *.changxie.com = server:https://223.5.5.5/dns-query
 *.changyan.com = server:https://223.5.5.5/dns-query
 *.changyou.com = server:https://223.5.5.5/dns-query
+*.chanpay.com = server:https://223.5.5.5/dns-query
 *.chaojituzi.net = server:https://223.5.5.5/dns-query
 *.chaonei.com = server:https://223.5.5.5/dns-query
 *.chaoxing.cc = server:https://223.5.5.5/dns-query
@@ -1902,6 +1912,9 @@
 *.chatglm.cn = server:https://223.5.5.5/dns-query
 *.chatqidian.cn = server:https://223.5.5.5/dns-query
 *.chatqidian.net = server:https://223.5.5.5/dns-query
+*.chatterfly.cn = server:https://223.5.5.5/dns-query
+*.chatterfly.tencent.com = server:https://223.5.5.5/dns-query
+*.chatterflycdn.com = server:https://223.5.5.5/dns-query
 *.chattext.cn = server:https://223.5.5.5/dns-query
 *.chatwrite.net = server:https://223.5.5.5/dns-query
 *.chatxiaoxiang.com = server:https://223.5.5.5/dns-query
@@ -1964,6 +1977,7 @@
 *.chinaexpressair.com = server:https://223.5.5.5/dns-query
 *.chinafix.com = server:https://223.5.5.5/dns-query
 *.chinafph.com = server:https://223.5.5.5/dns-query
+*.chinahpsy.com = server:https://223.5.5.5/dns-query
 *.chinahr.com = server:https://223.5.5.5/dns-query
 *.chinahtz.com = server:https://223.5.5.5/dns-query
 *.chinakaoyan.com = server:https://223.5.5.5/dns-query
@@ -2165,6 +2179,7 @@
 *.cloudnanjing.com = server:https://223.5.5.5/dns-query
 *.cloudnanning.com = server:https://223.5.5.5/dns-query
 *.cloudnantong.com = server:https://223.5.5.5/dns-query
+*.cloudpnr.com = server:https://223.5.5.5/dns-query
 *.cloudpush.iqiyi.com = server:https://223.5.5.5/dns-query
 *.cloudquanzhou.com = server:https://223.5.5.5/dns-query
 *.cloudsanya.com = server:https://223.5.5.5/dns-query
@@ -2210,11 +2225,13 @@
 *.cmcm.com = server:https://223.5.5.5/dns-query
 *.cmcmcdn.com = server:https://223.5.5.5/dns-query
 *.cmdcxls.com = server:https://223.5.5.5/dns-query
+*.cmecloud.cn = server:https://223.5.5.5/dns-query
 *.cmf.biz = server:https://223.5.5.5/dns-query
 *.cmf.ltd = server:https://223.5.5.5/dns-query
 *.cmfchina.com = server:https://223.5.5.5/dns-query
 *.cmft.com.cn = server:https://223.5.5.5/dns-query
 *.cmfunds.cn = server:https://223.5.5.5/dns-query
+*.cmgadx.com = server:https://223.5.5.5/dns-query
 *.cmicapm.com = server:https://223.5.5.5/dns-query
 *.cmicrwx.cn = server:https://223.5.5.5/dns-query
 *.cmicvip.cn = server:https://223.5.5.5/dns-query
@@ -2314,6 +2331,8 @@
 *.connectcommerce.com.cn = server:https://223.5.5.5/dns-query
 *.connectedcommerce.cn = server:https://223.5.5.5/dns-query
 *.contentchina.com = server:https://223.5.5.5/dns-query
+*.coocaa.com = server:https://223.5.5.5/dns-query
+*.coocaatv.com = server:https://223.5.5.5/dns-query
 *.cookicut.com = server:https://223.5.5.5/dns-query
 *.coolab.top = server:https://223.5.5.5/dns-query
 *.coolapk.com = server:https://223.5.5.5/dns-query
@@ -2383,6 +2402,7 @@
 *.crsky.com = server:https://223.5.5.5/dns-query
 *.cryuantafund.com = server:https://223.5.5.5/dns-query
 *.cs.com.cn = server:https://223.5.5.5/dns-query
+*.csair.cn = server:https://223.5.5.5/dns-query
 *.csair.com = server:https://223.5.5.5/dns-query
 *.csbew.com = server:https://223.5.5.5/dns-query
 *.csc108.com = server:https://223.5.5.5/dns-query
@@ -2548,6 +2568,7 @@
 *.datayi.cn = server:https://223.5.5.5/dns-query
 *.daton.com.cn = server:https://223.5.5.5/dns-query
 *.dayainfo.com = server:https://223.5.5.5/dns-query
+*.dayi.org.cn = server:https://223.5.5.5/dns-query
 *.dayin8.com = server:https://223.5.5.5/dns-query
 *.dayoo.com = server:https://223.5.5.5/dns-query
 *.daytx.cn = server:https://223.5.5.5/dns-query
@@ -2617,6 +2638,8 @@
 *.deepinos.org = server:https://223.5.5.5/dns-query
 *.deepseek.com = server:https://223.5.5.5/dns-query
 *.deepseeksvc.com = server:https://223.5.5.5/dns-query
+*.deli-tools.com = server:https://223.5.5.5/dns-query
+*.delicloud.com = server:https://223.5.5.5/dns-query
 *.dell-alw.com = server:https://223.5.5.5/dns-query
 *.dell-brand.com = server:https://223.5.5.5/dns-query
 *.dell.com.cn = server:https://223.5.5.5/dns-query
@@ -2656,6 +2679,7 @@
 *.dgphospital.com = server:https://223.5.5.5/dns-query
 *.dgtle.com = server:https://223.5.5.5/dns-query
 *.dgzq.com.cn = server:https://223.5.5.5/dns-query
+*.dhrest.com = server:https://223.5.5.5/dns-query
 *.dhsvc.cn = server:https://223.5.5.5/dns-query
 *.dianchacha.com = server:https://223.5.5.5/dns-query
 *.diandao.org = server:https://223.5.5.5/dns-query
@@ -2906,6 +2930,7 @@
 *.dxmstatic.com = server:https://223.5.5.5/dns-query
 *.dxmyqh.com = server:https://223.5.5.5/dns-query
 *.dxpmedia.com = server:https://223.5.5.5/dns-query
+*.dxsbb.com = server:https://223.5.5.5/dns-query
 *.dxy.cn = server:https://223.5.5.5/dns-query
 *.dxy.com = server:https://223.5.5.5/dns-query
 *.dxycdn.com = server:https://223.5.5.5/dns-query
@@ -2991,6 +3016,7 @@
 *.ecombdimg.com = server:https://223.5.5.5/dns-query
 *.ecombdstatic.com = server:https://223.5.5.5/dns-query
 *.ecombdvod.com = server:https://223.5.5.5/dns-query
+*.ecpan.cn = server:https://223.5.5.5/dns-query
 *.ecsg.com.cn = server:https://223.5.5.5/dns-query
 *.ectencent.cn = server:https://223.5.5.5/dns-query
 *.ectencent.com.cn = server:https://223.5.5.5/dns-query
@@ -3012,6 +3038,8 @@
 *.eduu.com = server:https://223.5.5.5/dns-query
 *.eduuu.com = server:https://223.5.5.5/dns-query
 *.eduyun.cn = server:https://223.5.5.5/dns-query
+*.eebbk.com = server:https://223.5.5.5/dns-query
+*.eebbk.net = server:https://223.5.5.5/dns-query
 *.eefcdn.com = server:https://223.5.5.5/dns-query
 *.eefocus.com = server:https://223.5.5.5/dns-query
 *.eeo.com.cn = server:https://223.5.5.5/dns-query
@@ -3074,6 +3102,7 @@
 *.eufycn.com = server:https://223.5.5.5/dns-query
 *.eufymake.com.cn = server:https://223.5.5.5/dns-query
 *.everbright.com = server:https://223.5.5.5/dns-query
+*.everisker.com = server:https://223.5.5.5/dns-query
 *.evolife.cn = server:https://223.5.5.5/dns-query
 *.ewdcloud.com = server:https://223.5.5.5/dns-query
 *.eword.cn = server:https://223.5.5.5/dns-query
@@ -3488,6 +3517,7 @@
 *.gitdrone.cn = server:https://223.5.5.5/dns-query
 *.gitee.com = server:https://223.5.5.5/dns-query
 *.gitee.io = server:https://223.5.5.5/dns-query
+*.giteeusercontent.com = server:https://223.5.5.5/dns-query
 *.gitv.cn = server:https://223.5.5.5/dns-query
 *.gitv.tv = server:https://223.5.5.5/dns-query
 *.gjgbdszt.cn = server:https://223.5.5.5/dns-query
@@ -3674,6 +3704,7 @@
 *.haidubooks.com = server:https://223.5.5.5/dns-query
 *.haier.com = server:https://223.5.5.5/dns-query
 *.haier.net = server:https://223.5.5.5/dns-query
+*.haiercash.com = server:https://223.5.5.5/dns-query
 *.haiersmarthomes.com = server:https://223.5.5.5/dns-query
 *.hailuoai.com = server:https://223.5.5.5/dns-query
 *.haimian.com = server:https://223.5.5.5/dns-query
@@ -3690,6 +3721,7 @@
 *.hanqiuming888.com = server:https://223.5.5.5/dns-query
 *.hanyi.com = server:https://223.5.5.5/dns-query
 *.hanyi.com.cn = server:https://223.5.5.5/dns-query
+*.hanyuguoxue.com = server:https://223.5.5.5/dns-query
 *.hao123.com = server:https://223.5.5.5/dns-query
 *.hao123img.com = server:https://223.5.5.5/dns-query
 *.hao123union.baidu.com = server:https://223.5.5.5/dns-query
@@ -3941,8 +3973,10 @@
 *.huajiao.com = server:https://223.5.5.5/dns-query
 *.huajingsec.com = server:https://223.5.5.5/dns-query
 *.huajinsc.cn = server:https://223.5.5.5/dns-query
+*.hualingdq.com.cn = server:https://223.5.5.5/dns-query
 *.hualv.com = server:https://223.5.5.5/dns-query
 *.huangyuhui.net = server:https://223.5.5.5/dns-query
+*.huanle.com = server:https://223.5.5.5/dns-query
 *.huanleguang.com = server:https://223.5.5.5/dns-query
 *.huanqiu.com = server:https://223.5.5.5/dns-query
 *.huanqiucdn.cn = server:https://223.5.5.5/dns-query
@@ -3993,6 +4027,7 @@
 *.huazhucorp.com = server:https://223.5.5.5/dns-query
 *.hubeidaily.net = server:https://223.5.5.5/dns-query
 *.hugecore.net = server:https://223.5.5.5/dns-query
+*.huifu.com = server:https://223.5.5.5/dns-query
 *.huijiaoyun.com = server:https://223.5.5.5/dns-query
 *.huijistatic.com = server:https://223.5.5.5/dns-query
 *.huijiwiki.com = server:https://223.5.5.5/dns-query
@@ -4662,6 +4697,7 @@
 *.jsfund.cn = server:https://223.5.5.5/dns-query
 *.jsj.top = server:https://223.5.5.5/dns-query
 *.jslife.net = server:https://223.5.5.5/dns-query
+*.jslink.com = server:https://223.5.5.5/dns-query
 *.jsrdgg.com = server:https://223.5.5.5/dns-query
 *.jsterp.cn = server:https://223.5.5.5/dns-query
 *.jstti.com = server:https://223.5.5.5/dns-query
@@ -4835,6 +4871,7 @@
 *.kmcb-cn-east-3.cn = server:https://223.5.5.5/dns-query
 *.kmcb-cn-north-4.cn = server:https://223.5.5.5/dns-query
 *.kmeila.com = server:https://223.5.5.5/dns-query
+*.kmf.com = server:https://223.5.5.5/dns-query
 *.kmop-cn-east-3.cn = server:https://223.5.5.5/dns-query
 *.kmop-cn-north-4.cn = server:https://223.5.5.5/dns-query
 *.knet.cn = server:https://223.5.5.5/dns-query
@@ -4870,6 +4907,7 @@
 *.ksyuncdn.com = server:https://223.5.5.5/dns-query
 *.ksyungslb.com = server:https://223.5.5.5/dns-query
 *.ktv.com = server:https://223.5.5.5/dns-query
+*.ku25.com = server:https://223.5.5.5/dns-query
 *.ku6.com = server:https://223.5.5.5/dns-query
 *.ku6cdn.com = server:https://223.5.5.5/dns-query
 *.ku6img.com = server:https://223.5.5.5/dns-query
@@ -5041,6 +5079,7 @@
 *.ldmnq.com = server:https://223.5.5.5/dns-query
 *.le.com = server:https://223.5.5.5/dns-query
 *.le5vb.cn = server:https://223.5.5.5/dns-query
+*.leader.com.cn = server:https://223.5.5.5/dns-query
 *.leagueoflegends.cn = server:https://223.5.5.5/dns-query
 *.leangoo.com = server:https://223.5.5.5/dns-query
 *.leanote.com = server:https://223.5.5.5/dns-query
@@ -5102,6 +5141,7 @@
 *.letvcdn.com = server:https://223.5.5.5/dns-query
 *.letvimg.com = server:https://223.5.5.5/dns-query
 *.leyuansu.com = server:https://223.5.5.5/dns-query
+*.lezi.com = server:https://223.5.5.5/dns-query
 *.lf126.net = server:https://223.5.5.5/dns-query
 *.lf127.net = server:https://223.5.5.5/dns-query
 *.lg3000.top = server:https://223.5.5.5/dns-query
@@ -5156,6 +5196,7 @@
 *.listenai.com = server:https://223.5.5.5/dns-query
 *.litessl.cn = server:https://223.5.5.5/dns-query
 *.litessl.com = server:https://223.5.5.5/dns-query
+*.littleswan.com = server:https://223.5.5.5/dns-query
 *.liulanqi.net = server:https://223.5.5.5/dns-query
 *.liulishuo.com = server:https://223.5.5.5/dns-query
 *.liunn.com = server:https://223.5.5.5/dns-query
@@ -5211,6 +5252,7 @@
 *.lotpc.com = server:https://223.5.5.5/dns-query
 *.louisvuitton.cn = server:https://223.5.5.5/dns-query
 *.loupan.com = server:https://223.5.5.5/dns-query
+*.lovengame.com = server:https://223.5.5.5/dns-query
 *.lovestu.com = server:https://223.5.5.5/dns-query
 *.loveutips.com = server:https://223.5.5.5/dns-query
 *.lpl.com.cn = server:https://223.5.5.5/dns-query
@@ -5261,6 +5303,7 @@
 *.lxway.com = server:https://223.5.5.5/dns-query
 *.lxzjjt.cn = server:https://223.5.5.5/dns-query
 *.lxzjjt.com = server:https://223.5.5.5/dns-query
+*.lxzwedu.com = server:https://223.5.5.5/dns-query
 *.ly.com = server:https://223.5.5.5/dns-query
 *.lydaas.cn = server:https://223.5.5.5/dns-query
 *.lydaas.com = server:https://223.5.5.5/dns-query
@@ -5400,6 +5443,8 @@
 *.meipian.cn = server:https://223.5.5.5/dns-query
 *.meipian.me = server:https://223.5.5.5/dns-query
 *.meiqia.com = server:https://223.5.5.5/dns-query
+*.meiqiacloud.com = server:https://223.5.5.5/dns-query
+*.meiqiausercontent.com = server:https://223.5.5.5/dns-query
 *.meishichina.com = server:https://223.5.5.5/dns-query
 *.meishitx.com = server:https://223.5.5.5/dns-query
 *.meitu.com = server:https://223.5.5.5/dns-query
@@ -5410,6 +5455,7 @@
 *.meituxiuxiu.com = server:https://223.5.5.5/dns-query
 *.meiwulist.com = server:https://223.5.5.5/dns-query
 *.meiyan.com = server:https://223.5.5.5/dns-query
+*.meizgd.com = server:https://223.5.5.5/dns-query
 *.meizu.cn = server:https://223.5.5.5/dns-query
 *.meizu.com = server:https://223.5.5.5/dns-query
 *.meloong.com = server:https://223.5.5.5/dns-query
@@ -5636,6 +5682,8 @@
 *.mtrace.qq.com = server:https://223.5.5.5/dns-query
 *.mtyun.com = server:https://223.5.5.5/dns-query
 *.mucang.cn = server:https://223.5.5.5/dns-query
+*.mucfc.com = server:https://223.5.5.5/dns-query
+*.muchong.com = server:https://223.5.5.5/dns-query
 *.mugeda.com = server:https://223.5.5.5/dns-query
 *.muji.com.cn = server:https://223.5.5.5/dns-query
 *.mukewang.com = server:https://223.5.5.5/dns-query
@@ -5663,6 +5711,7 @@
 *.mybank.cn = server:https://223.5.5.5/dns-query
 *.mychinaunicom.com = server:https://223.5.5.5/dns-query
 *.mycloudnas.com = server:https://223.5.5.5/dns-query
+*.mydigit.cn = server:https://223.5.5.5/dns-query
 *.mydown.com = server:https://223.5.5.5/dns-query
 *.mydrivers.com = server:https://223.5.5.5/dns-query
 *.myelasticsearch.com = server:https://223.5.5.5/dns-query
@@ -5726,6 +5775,7 @@
 *.natfrp.com = server:https://223.5.5.5/dns-query
 *.nattest-china.com = server:https://223.5.5.5/dns-query
 *.nbd.com.cn = server:https://223.5.5.5/dns-query
+*.nbdeli.cn = server:https://223.5.5.5/dns-query
 *.nbdeli.com = server:https://223.5.5.5/dns-query
 *.nbmzyl.com = server:https://223.5.5.5/dns-query
 *.nbmzyy.com = server:https://223.5.5.5/dns-query
@@ -5897,6 +5947,7 @@
 *.ofweek.com = server:https://223.5.5.5/dns-query
 *.oi-wiki.com = server:https://223.5.5.5/dns-query
 *.oicq88.com = server:https://223.5.5.5/dns-query
+*.okii.com = server:https://223.5.5.5/dns-query
 *.okjike.com = server:https://223.5.5.5/dns-query
 *.okjk.co = server:https://223.5.5.5/dns-query
 *.oklink.com = server:https://223.5.5.5/dns-query
@@ -6035,6 +6086,7 @@
 *.pangolin.snssdk.com = server:https://223.5.5.5/dns-query
 *.panplayable-toutiao-b.com = server:https://223.5.5.5/dns-query
 *.panplayable-toutiao.com = server:https://223.5.5.5/dns-query
+*.pantum.cn = server:https://223.5.5.5/dns-query
 *.paopaoche.net = server:https://223.5.5.5/dns-query
 *.papegames.cn = server:https://223.5.5.5/dns-query
 *.papegames.com = server:https://223.5.5.5/dns-query
@@ -6290,6 +6342,8 @@
 *.qidian.com = server:https://223.5.5.5/dns-query
 *.qie.tv = server:https://223.5.5.5/dns-query
 *.qifeiye.com = server:https://223.5.5.5/dns-query
+*.qifu.com = server:https://223.5.5.5/dns-query
+*.qifu.tech = server:https://223.5.5.5/dns-query
 *.qihoo.com = server:https://223.5.5.5/dns-query
 *.qihoo.net = server:https://223.5.5.5/dns-query
 *.qihuapi.cn = server:https://223.5.5.5/dns-query
@@ -6475,6 +6529,7 @@
 *.rmwxgame.com = server:https://223.5.5.5/dns-query
 *.rnote.com = server:https://223.5.5.5/dns-query
 *.ro.com = server:https://223.5.5.5/dns-query
+*.robam.com = server:https://223.5.5.5/dns-query
 *.roblox.cn = server:https://223.5.5.5/dns-query
 *.roblox.qq.com = server:https://223.5.5.5/dns-query
 *.robloxdev.cn = server:https://223.5.5.5/dns-query
@@ -6490,6 +6545,7 @@
 *.rongechain.com = server:https://223.5.5.5/dns-query
 *.ronghub.com = server:https://223.5.5.5/dns-query
 *.rongshuxia.com = server:https://223.5.5.5/dns-query
+*.ronshen.com.cn = server:https://223.5.5.5/dns-query
 *.roomeet.cn = server:https://223.5.5.5/dns-query
 *.route53.cn = server:https://223.5.5.5/dns-query
 *.routewize.com = server:https://223.5.5.5/dns-query
@@ -6518,6 +6574,7 @@
 *.runoob.com = server:https://223.5.5.5/dns-query
 *.ruseer.com = server:https://223.5.5.5/dns-query
 *.ruubypay.com = server:https://223.5.5.5/dns-query
+*.ruyi.cn = server:https://223.5.5.5/dns-query
 *.rwkv.cn = server:https://223.5.5.5/dns-query
 *.rwkv.com = server:https://223.5.5.5/dns-query
 *.rzrc114.com = server:https://223.5.5.5/dns-query
@@ -6545,6 +6602,7 @@
 *.sandai.net = server:https://223.5.5.5/dns-query
 *.sandisk.cn = server:https://223.5.5.5/dns-query
 *.sangfor.com.cn = server:https://223.5.5.5/dns-query
+*.sanguosha.cn = server:https://223.5.5.5/dns-query
 *.sanguosha.com = server:https://223.5.5.5/dns-query
 *.sankuai.com = server:https://223.5.5.5/dns-query
 *.sanweihou.com = server:https://223.5.5.5/dns-query
@@ -6614,6 +6672,7 @@
 *.seewo.com = server:https://223.5.5.5/dns-query
 *.segmentfault.com = server:https://223.5.5.5/dns-query
 *.segwayrobotics.com = server:https://223.5.5.5/dns-query
+*.sekorm.com = server:https://223.5.5.5/dns-query
 *.senachina.com = server:https://223.5.5.5/dns-query
 *.sencdn.com = server:https://223.5.5.5/dns-query
 *.seniverse.com = server:https://223.5.5.5/dns-query
@@ -6678,6 +6737,7 @@
 *.shelter-china.com = server:https://223.5.5.5/dns-query
 *.shelterdome.net = server:https://223.5.5.5/dns-query
 *.shengdaosoft.com = server:https://223.5.5.5/dns-query
+*.shengfm.cn = server:https://223.5.5.5/dns-query
 *.shengpay.com = server:https://223.5.5.5/dns-query
 *.shengqugames.com = server:https://223.5.5.5/dns-query
 *.shengwang.cn = server:https://223.5.5.5/dns-query
@@ -6695,6 +6755,7 @@
 *.shidianguji.com = server:https://223.5.5.5/dns-query
 *.shifen.com = server:https://223.5.5.5/dns-query
 *.shihuo.cn = server:https://223.5.5.5/dns-query
+*.shihuocdn.cn = server:https://223.5.5.5/dns-query
 *.shijiexia.com = server:https://223.5.5.5/dns-query
 *.shimo.im = server:https://223.5.5.5/dns-query
 *.shimonote.com = server:https://223.5.5.5/dns-query
@@ -6713,6 +6774,7 @@
 *.shopoppo.cn = server:https://223.5.5.5/dns-query
 *.shopoppo.com.cn = server:https://223.5.5.5/dns-query
 *.shoppingads.cn = server:https://223.5.5.5/dns-query
+*.shoprobam.com = server:https://223.5.5.5/dns-query
 *.shopss.com = server:https://223.5.5.5/dns-query
 *.shoujihuifu.com = server:https://223.5.5.5/dns-query
 *.shouqianba.com = server:https://223.5.5.5/dns-query
@@ -6782,7 +6844,9 @@
 *.skypixel.com = server:https://223.5.5.5/dns-query
 *.skysea.com = server:https://223.5.5.5/dns-query
 *.skyworth.com = server:https://223.5.5.5/dns-query
+*.skyworthbox.com = server:https://223.5.5.5/dns-query
 *.skyworthdigital.com = server:https://223.5.5.5/dns-query
+*.skyworthiot.com = server:https://223.5.5.5/dns-query
 *.skywt.cn = server:https://223.5.5.5/dns-query
 *.sl916.com = server:https://223.5.5.5/dns-query
 *.slbauto.com = server:https://223.5.5.5/dns-query
@@ -6861,6 +6925,7 @@
 *.sovcloud-usercontent.cn = server:https://223.5.5.5/dns-query
 *.sovcloud.cn = server:https://223.5.5.5/dns-query
 *.sparenode.com = server:https://223.5.5.5/dns-query
+*.sparke.cn = server:https://223.5.5.5/dns-query
 *.sparkletour.com = server:https://223.5.5.5/dns-query
 *.spcdntip.com = server:https://223.5.5.5/dns-query
 *.spcdntipbak.com = server:https://223.5.5.5/dns-query
@@ -6948,6 +7013,7 @@
 *.stointl.com = server:https://223.5.5.5/dns-query
 *.stosolution.com = server:https://223.5.5.5/dns-query
 *.study360.com.cn = server:https://223.5.5.5/dns-query
+*.stzy.com = server:https://223.5.5.5/dns-query
 *.suanya.cn = server:https://223.5.5.5/dns-query
 *.suanya.com = server:https://223.5.5.5/dns-query
 *.sui.com = server:https://223.5.5.5/dns-query
@@ -7170,6 +7236,7 @@
 *.tefscloud.com = server:https://223.5.5.5/dns-query
 *.tefscloud.net = server:https://223.5.5.5/dns-query
 *.tekkenthree.com = server:https://223.5.5.5/dns-query
+*.teleai.com.cn = server:https://223.5.5.5/dns-query
 *.teleows.com = server:https://223.5.5.5/dns-query
 *.telunsu.net = server:https://223.5.5.5/dns-query
 *.tenant-zone-dev.com = server:https://223.5.5.5/dns-query
@@ -7537,6 +7604,7 @@
 *.uc.cn = server:https://223.5.5.5/dns-query
 *.uc123.com = server:https://223.5.5.5/dns-query
 *.ucbug.com = server:https://223.5.5.5/dns-query
+*.uce.cn = server:https://223.5.5.5/dns-query
 *.ucfly.com = server:https://223.5.5.5/dns-query
 *.ucg.cn = server:https://223.5.5.5/dns-query
 *.ucgslb.cn = server:https://223.5.5.5/dns-query
@@ -7606,7 +7674,9 @@
 *.umetrip.com = server:https://223.5.5.5/dns-query
 *.umetrip.com.cn = server:https://223.5.5.5/dns-query
 *.umetrip.net.cn = server:https://223.5.5.5/dns-query
+*.umfintech.com = server:https://223.5.5.5/dns-query
 *.umiwi.com = server:https://223.5.5.5/dns-query
+*.umpay.com = server:https://223.5.5.5/dns-query
 *.umsns.com = server:https://223.5.5.5/dns-query
 *.umtrack.com = server:https://223.5.5.5/dns-query
 *.unaming.cn = server:https://223.5.5.5/dns-query
@@ -7739,12 +7809,14 @@
 *.vhengdata.com = server:https://223.5.5.5/dns-query
 *.viayoo.com = server:https://223.5.5.5/dns-query
 *.vic18.com = server:https://223.5.5.5/dns-query
+*.vidda.tv = server:https://223.5.5.5/dns-query
 *.videocc.net = server:https://223.5.5.5/dns-query
 *.videojj.com = server:https://223.5.5.5/dns-query
 *.videoself.cn = server:https://223.5.5.5/dns-query
 *.videoxiaoyouxi.com = server:https://223.5.5.5/dns-query
 *.vijos.org = server:https://223.5.5.5/dns-query
 *.vip.com = server:https://223.5.5.5/dns-query
+*.vipbaihe.com = server:https://223.5.5.5/dns-query
 *.vipbcw.com = server:https://223.5.5.5/dns-query
 *.vipdlt.com = server:https://223.5.5.5/dns-query
 *.vipexam.org = server:https://223.5.5.5/dns-query
@@ -7934,6 +8006,7 @@
 *.wallstreetcn.com = server:https://223.5.5.5/dns-query
 *.walmart.cn = server:https://223.5.5.5/dns-query
 *.wamawama.com = server:https://223.5.5.5/dns-query
+*.wan.com = server:https://223.5.5.5/dns-query
 *.wandoujia.com = server:https://223.5.5.5/dns-query
 *.wanfangdata.com.cn = server:https://223.5.5.5/dns-query
 *.wangmeng.baidu.com = server:https://223.5.5.5/dns-query
@@ -8000,6 +8073,7 @@
 *.weidian.com = server:https://223.5.5.5/dns-query
 *.weilaicaijing.com = server:https://223.5.5.5/dns-query
 *.weilaiyunxiao.com = server:https://223.5.5.5/dns-query
+*.weiling.cn = server:https://223.5.5.5/dns-query
 *.weimob.com = server:https://223.5.5.5/dns-query
 *.weimobdc.com = server:https://223.5.5.5/dns-query
 *.weiphone.net = server:https://223.5.5.5/dns-query
@@ -8015,6 +8089,7 @@
 *.wenjuan.com = server:https://223.5.5.5/dns-query
 *.wenkeju.com = server:https://223.5.5.5/dns-query
 *.wenkub.com = server:https://223.5.5.5/dns-query
+*.wenming.cn = server:https://223.5.5.5/dns-query
 *.wenmingban.com = server:https://223.5.5.5/dns-query
 *.wenpai.org = server:https://223.5.5.5/dns-query
 *.wenshushu.cn = server:https://223.5.5.5/dns-query
@@ -8105,6 +8180,7 @@
 *.woozooo.com = server:https://223.5.5.5/dns-query
 *.woread.com.cn = server:https://223.5.5.5/dns-query
 *.workbuddy.cn = server:https://223.5.5.5/dns-query
+*.workbuddy.host = server:https://223.5.5.5/dns-query
 *.workercn.cn = server:https://223.5.5.5/dns-query
 *.worktile.com = server:https://223.5.5.5/dns-query
 *.worldofship.cn = server:https://223.5.5.5/dns-query
@@ -8205,6 +8281,7 @@
 *.xdtool.com = server:https://223.5.5.5/dns-query
 *.xdwan.com = server:https://223.5.5.5/dns-query
 *.xedge.cc = server:https://223.5.5.5/dns-query
+*.xeknow.com = server:https://223.5.5.5/dns-query
 *.xesimg.com = server:https://223.5.5.5/dns-query
 *.xf-fund.com = server:https://223.5.5.5/dns-query
 *.xfdown.com = server:https://223.5.5.5/dns-query
@@ -8240,6 +8317,7 @@
 *.xiaochuanyun.com = server:https://223.5.5.5/dns-query
 *.xiaodutv.com = server:https://223.5.5.5/dns-query
 *.xiaoe-tech.com = server:https://223.5.5.5/dns-query
+*.xiaoeknow.com = server:https://223.5.5.5/dns-query
 *.xiaogouh5.com = server:https://223.5.5.5/dns-query
 *.xiaohe.cn = server:https://223.5.5.5/dns-query
 *.xiaoheihe.cn = server:https://223.5.5.5/dns-query
@@ -8280,6 +8358,7 @@
 *.xiaomiwear.com = server:https://223.5.5.5/dns-query
 *.xiaomixiaoai.com = server:https://223.5.5.5/dns-query
 *.xiaomiyoupin.com = server:https://223.5.5.5/dns-query
+*.xiaopaitech.com = server:https://223.5.5.5/dns-query
 *.xiaopeng.com = server:https://223.5.5.5/dns-query
 *.xiaoting.com = server:https://223.5.5.5/dns-query
 *.xiaoxiaapi.com = server:https://223.5.5.5/dns-query
@@ -8346,6 +8425,7 @@
 *.xkw.com = server:https://223.5.5.5/dns-query
 *.xlcx.cn = server:https://223.5.5.5/dns-query
 *.xmcdn.com = server:https://223.5.5.5/dns-query
+*.xmcimg.com = server:https://223.5.5.5/dns-query
 *.xmhouse.com = server:https://223.5.5.5/dns-query
 *.xmoj.tech = server:https://223.5.5.5/dns-query
 *.xn--7hvy28f.cn = server:https://223.5.5.5/dns-query
@@ -8533,6 +8613,7 @@
 *.ynsj001.com = server:https://223.5.5.5/dns-query
 *.yo9.com = server:https://223.5.5.5/dns-query
 *.yocajr.com = server:https://223.5.5.5/dns-query
+*.yokagames.com = server:https://223.5.5.5/dns-query
 *.yokaverse.com = server:https://223.5.5.5/dns-query
 *.yoma.cn = server:https://223.5.5.5/dns-query
 *.yonyou.com = server:https://223.5.5.5/dns-query
@@ -8543,6 +8624,7 @@
 *.youba.com = server:https://223.5.5.5/dns-query
 *.youbianku.com = server:https://223.5.5.5/dns-query
 *.youboy.com = server:https://223.5.5.5/dns-query
+*.youcash.com = server:https://223.5.5.5/dns-query
 *.youdao.com = server:https://223.5.5.5/dns-query
 *.youdaoads.com = server:https://223.5.5.5/dns-query
 *.youhua.com = server:https://223.5.5.5/dns-query
@@ -8584,6 +8666,7 @@
 *.ysepay.com = server:https://223.5.5.5/dns-query
 *.ysjf.com = server:https://223.5.5.5/dns-query
 *.yslyhr.com = server:https://223.5.5.5/dns-query
+*.yspapp.cn = server:https://223.5.5.5/dns-query
 *.yst.com.cn = server:https://223.5.5.5/dns-query
 *.ystbds.com = server:https://223.5.5.5/dns-query
 *.ysten.com = server:https://223.5.5.5/dns-query
@@ -8899,11 +8982,13 @@
 *.zsyyb.cn = server:https://223.5.5.5/dns-query
 *.zszq.com = server:https://223.5.5.5/dns-query
 *.zt-express.com = server:https://223.5.5.5/dns-query
+*.zt-g.com = server:https://223.5.5.5/dns-query
 *.zte.com.cn = server:https://223.5.5.5/dns-query
 *.ztedevices.com = server:https://223.5.5.5/dns-query
 *.ztemall.com = server:https://223.5.5.5/dns-query
 *.ztems.com = server:https://223.5.5.5/dns-query
 *.ztfsec.com = server:https://223.5.5.5/dns-query
+*.ztgame.com = server:https://223.5.5.5/dns-query
 *.ztna-dingtalk.com = server:https://223.5.5.5/dns-query
 *.zto.cn = server:https://223.5.5.5/dns-query
 *.zto.com = server:https://223.5.5.5/dns-query
